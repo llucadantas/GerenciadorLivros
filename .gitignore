@@ -1,0 +1,36 @@
+# ==================================
+# 1. IDEs e Arquivos de Configuração
+# ==================================
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# ==================================
+# 2. Build e Compilação Java/Maven
+# ==================================
+target/
+build/
+*.class
+*.jar
+*.war
+
+# ==================================
+# 3. Docker e Variáveis de Ambiente
+# ==================================
+.env
+.env.local
+*.env
+!.env.example
+
+postgres-data/
+mysql-data/
+docker-data/
+
+# ==================================
+# 4. Logs e Arquivos Temporários
+# ==================================
+*.log
+*.tmp
